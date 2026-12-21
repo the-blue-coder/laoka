@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#e85d04"/>
+  <!-- Steam -->
+  <path d="M192 212 Q178 184 192 156" stroke="white" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M256 200 Q242 172 256 144" stroke="white" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M320 212 Q334 184 320 156" stroke="white" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <!-- Bowl rim -->
+  <rect x="96" y="236" width="320" height="28" rx="14" fill="white"/>
+  <!-- Bowl body -->
+  <path d="M104 252 Q108 396 256 404 Q404 396 408 252 Z" fill="white"/>
+  <!-- Base -->
+  <rect x="184" y="392" width="144" height="22" rx="11" fill="white"/>
+</svg>

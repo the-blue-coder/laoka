@@ -1,0 +1,84 @@
+{
+	"nav": {
+		"todaysLaoka": "Laoka du jour",
+		"ingredients": "Ingrédients",
+		"history": "Historique",
+		"settings": "Paramètres",
+		"language": "Langue",
+		"signOut": "Se déconnecter"
+	},
+	"ingredients": {
+		"title": "Ingrédients",
+		"add": "Ajouter des ingrédients",
+		"edit": "Modifier l'ingrédient",
+		"save": "Enregistrer",
+		"cancel": "Annuler",
+		"namePlaceholder": "ex. Tomate",
+		"nameLabel": "Nom",
+		"deleteTitle": "Supprimer l'ingrédient",
+		"deleteMessage": "Êtes-vous sûr de vouloir supprimer cet ingrédient ? Cette action est irréversible.",
+		"emptyState": "Aucun ingrédient pour l'instant. Ajoutez le premier.",
+		"errorInUse": "Cet ingrédient est utilisé dans une ou plusieurs entrées journalières et ne peut pas être supprimé.",
+		"addBatchTitle": "Ajouter des ingrédients",
+		"batchPlaceholder": "Un ingrédient par ligne\nex. Tomate\nOignon\nAil",
+		"batchEmptyError": "Saisissez au moins un nom d'ingrédient"
+	},
+	"dashboard": {
+		"greetings": [
+			"Salut !",
+			"Bonjour !",
+			"On mange ?",
+			"À table !",
+			"C'est l'heure !",
+			"Heure du repas",
+			"Tu as faim ?",
+			"Bonne journée !",
+			"Bien dormi ?",
+			"Allez, on mange !",
+			"Ça sent bon !",
+			"Nouvelle journée",
+			"Régalez-vous !",
+			"Rituel du jour",
+			"Ventre vide ?",
+			"Bon appétit !",
+			"C'est parti !",
+			"Choisis ton plat",
+			"Bien manger, bien vivre",
+			"On fait quoi ?"
+		],
+		"subtitle": "Planifiez votre laoka du jour",
+		"todayTitle": "Laoka du jour",
+		"todaySubtitle": "Qu'est-ce qu'on mange aujourd'hui ?",
+		"slotCountLabel": "Ingrédients",
+		"edit": "Modifier",
+		"nextPage": "Suivant",
+		"previousPage": "Précédent",
+		"shuffle": "Mélanger",
+		"save": "Enregistrer",
+		"saved": "Enregistré",
+		"saveError": "Une erreur s'est produite lors de l'enregistrement.",
+		"saveErrorEmpty": "Veuillez mélanger au moins un ingrédient avant d'enregistrer.",
+		"emptyIngredientsPrompt": "Aucun ingrédient disponible.",
+		"addIngredientsLink": "Ajoutez des ingrédients d'abord",
+		"historyTitle": "Entrées récentes",
+		"historyEmpty": "Aucune entrée passée pour l'instant. Le laoka d'hier apparaîtra ici.",
+		"historyNoIngredients": "Aucun ingrédient",
+		"historyDate": "Date",
+		"historyIngredients": "Ingrédients"
+	},
+	"settings": {
+		"language": {
+			"title": "Langue",
+			"label": "Langue d'affichage",
+			"save": "Enregistrer",
+			"saved": "Enregistré"
+		}
+	},
+	"common": {
+		"cancel": "Annuler",
+		"confirm": "Confirmer",
+		"delete": "Supprimer",
+		"error": "Une erreur s'est produite.",
+		"loading": "Chargement..."
+	}
+}

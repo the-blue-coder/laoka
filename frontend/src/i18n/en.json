@@ -1,0 +1,84 @@
+{
+	"nav": {
+		"todaysLaoka": "Today's Laoka",
+		"ingredients": "Ingredients",
+		"history": "History",
+		"settings": "Settings",
+		"language": "Language",
+		"signOut": "Sign out"
+	},
+	"ingredients": {
+		"title": "Ingredients",
+		"add": "Add ingredients",
+		"edit": "Edit ingredient",
+		"save": "Save",
+		"cancel": "Cancel",
+		"namePlaceholder": "e.g. Tomato",
+		"nameLabel": "Name",
+		"deleteTitle": "Delete ingredient",
+		"deleteMessage": "Are you sure you want to delete this ingredient? This action cannot be undone.",
+		"emptyState": "No ingredients yet. Add your first one.",
+		"errorInUse": "This ingredient is used in one or more daily entries and cannot be deleted.",
+		"addBatchTitle": "Add ingredients",
+		"batchPlaceholder": "One ingredient per line\ne.g. Tomato\nOnion\nGarlic",
+		"batchEmptyError": "Enter at least one ingredient name"
+	},
+	"dashboard": {
+		"greetings": [
+			"Hey there!",
+			"Good morning!",
+			"What's cooking?",
+			"Let's eat!",
+			"Time to plan",
+			"Food o'clock",
+			"Ready to eat?",
+			"Stay fueled",
+			"Eat well today",
+			"Fuel up!",
+			"Make it tasty",
+			"New day ahead",
+			"Rise & eat!",
+			"Daily ritual",
+			"Hungry yet?",
+			"Bon appétit!",
+			"Let's go!",
+			"Pick your dish",
+			"Eat well, live well",
+			"What's today?"
+		],
+		"subtitle": "Plan your daily laoka",
+		"todayTitle": "Today's Laoka",
+		"todaySubtitle": "What are we having today?",
+		"slotCountLabel": "Ingredients",
+		"edit": "Edit",
+		"nextPage": "Next",
+		"previousPage": "Previous",
+		"shuffle": "Shuffle",
+		"save": "Save",
+		"saved": "Saved",
+		"saveError": "Something went wrong while saving.",
+		"saveErrorEmpty": "Please shuffle at least one ingredient before saving.",
+		"emptyIngredientsPrompt": "No ingredients available.",
+		"addIngredientsLink": "Add ingredients first",
+		"historyTitle": "Recent entries",
+		"historyEmpty": "No past entries yet. Yesterday's laoka will appear here.",
+		"historyNoIngredients": "No ingredients",
+		"historyDate": "Date",
+		"historyIngredients": "Ingredients"
+	},
+	"settings": {
+		"language": {
+			"title": "Language",
+			"label": "Display language",
+			"save": "Save",
+			"saved": "Saved"
+		}
+	},
+	"common": {
+		"cancel": "Cancel",
+		"confirm": "Confirm",
+		"delete": "Delete",
+		"error": "Something went wrong.",
+		"loading": "Loading..."
+	}
+}

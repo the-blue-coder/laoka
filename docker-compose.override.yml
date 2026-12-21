@@ -1,0 +1,21 @@
+name: laoka
+
+services:
+  backend:
+    ports:
+      - "8000:80"
+    env_file:
+      - ./backend/.env.local
+    volumes:
+      - ./backend:/var/www/html
+      - /var/www/html/vendor
+
+  frontend:
+    ports:
+      - "3000:3000"
+    environment:
+      WATCHPACK_POLLING: "true"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+      - /app/.next
